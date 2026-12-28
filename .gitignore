@@ -1,0 +1,7 @@
+node_modules/
+.env
+gateway/.env
+expense-api/.env
+client/.env
+dist/
+.DS_Store
